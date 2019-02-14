@@ -19,13 +19,13 @@ Consider `settings.bat` a template file.
 You will need to change this **every time** you want to change the transcode settings. Proxy files and other mass transcoding operations have the same settings that are used over each one. It's easier to have it this way.
 Set and forget.
 
-To better learn the software, cut a 1 minute portion of video out (or less): For quick transcoding, so you can see the impact of your settings. There's no need to wait for it to go through a long video, and then find out things aren't as you'd hoped.
+To better learn the software, cut a 1-minute portion of video out (or less): For quick transcoding, so you can see the impact of your settings. There's no need to wait for it to go through a long video, and then find out things aren't as you'd hoped.
 
 ## To begin:
  - Head to https://github.com/TcNobo/TcNo-Transcoder/
  - Click `Clone or download` and then `Download ZIP`
  - Extract to a folder that you can easily access (You will be returning here to use the program)
- - Open `settings.bat` with a text editor of your choice. Preferrably, use one with code highlighting. 
+ - Open `settings.bat` with a text editor of your choice. Preferably, use one with code highlighting. 
  Some good examples are:
 	 - [Microsoft Visual Studio Code](https://code.visualstudio.com/)
 	 - [Notepad++](https://notepad-plus-plus.org/download/v7.6.3.html)
