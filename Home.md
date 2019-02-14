@@ -1,3 +1,4 @@
+![TcNo Transcoder Banner](https://github.com/TcNobo/TcNo-Transcoder/blob/master/docs/img/banner1.png)
 # Welcome to the TcNo Transcoder Wiki!
 ### Here you will find info that will help you on your journey of:
 - **Transcoding single and multiple files**, using **NVENC**, while **keeping audio tracks as is**. No more hassling with Multi-track audio and figuring out what commands to run.
