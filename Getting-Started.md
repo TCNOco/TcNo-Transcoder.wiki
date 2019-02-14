@@ -1,17 +1,3 @@
-
-# Welcome to the TcNo Transcoder Wiki!
-### Here you will find info that will help you on your journey of:
-- **Transcoding single and multiple files**, using **NVENC**, while **keeping audio tracks as is**. No more hassling with Multi-track audio and figuring out what commands to run.
-- **Creating 'proxy' or 'scratch' video files** for editing software like Adobe Premiere Pro, **with multitrack audio**. Premiere, for example, needs the source and scratch files to have matching audio tracks. It will, however, not transcode a file and keep multiple audio tracks.
-
-Where do you begin?
-**Getting Started** -- Your first few steps with TcNo Transcoder.
-**Settings** -- You need to change some things before you start rendering. Learn how to do so, here.
-**Updating** -- Learn how to keep the software up to date, here.
-
-For **NVEncC Requirements** see: https://github.com/rigaya/NVEnc
-
-
 # Getting Started
 ### It's always nice to see a new face around here :)
 **Before we get started:**
