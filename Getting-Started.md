@@ -1,4 +1,3 @@
-# Getting Started
 ### It's always nice to see a new face around here :)
 **Before we get started:**
 Consider `settings.bat` a template file.
