@@ -12,7 +12,7 @@ These are the variables you'll be changing. You don't need to change any other f
 **"Set"** simply tells Windows to set variable **x** to value **y**.
 
  - **outFM:** Sets the output file format. Example: mp4
- - **suf:** Set your output file's suffix. `_Proxy` is default. 
+ - **suf:** Set your output file's suffix. `_Proxy` is the default. 
  Setting it to `_Proxy` will transcode `test.mp4` into `text_Proxy.mp4` (Or the format you set above) -- This is Adobe Premiere Pro's default.
  - **outFLD:** Sets the output directory. `Blank by default`. Leave it blank will save your transcoded files to the input file's folder. Example: `D:\Documents` **WITHOUT a backslash (\) afterwards!**
  - **res:** Sets the output resolution. `640x320` is default. Example: 1280x720
@@ -49,4 +49,4 @@ Other options are half-pel and full-pel, decreasing in quality in that order.
  - **otherargs:** Set other arguments to be appended to the end of the command string here.
  - **ovrr:** **OVERRIDES EVERY SETTING PRIOR EXCEPT FOR OTHERARGS**
 This lets you set everything yourself in the string here. Only do this if you understand what is being run.
-The program will only add the `input` and `output` files, as well as pick the right NVEncC encoder (x32 or x64). Everythign entered here will be stuck right on the end of the string, to be run by the encoder.
+The program will only add the `input` and `output` files, as well as pick the right NVEncC encoder (x32 or x64). Everything entered here will be stuck right on the end of the string, to be run by the encoder.
