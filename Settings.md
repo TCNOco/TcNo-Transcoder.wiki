@@ -45,6 +45,8 @@ Other options are half-pel and full-pel, decreasing in quality in that order.
  - **maxbr:** Sets the max bitrate, when using VBR. Leave it `BLANK` when not using VBR.
 
 ### Optional extras
+ - **gpu:** Manually set which GPU to use. `BLANK` by default, will pick the best card to use automatically.
+> To see which cards you can use, run the command "NVEncC --check-device" or "NVEncC64 --check-device", or run the program with the `-d` or `--devices` flag.
  - **bit:** Manually set Windows x32 or x64 here. `BLANK` by default.
  - **otherargs:** Set other arguments to be appended to the end of the command string here.
  - **ovrr:** **OVERRIDES EVERY SETTING PRIOR EXCEPT FOR OTHERARGS**
