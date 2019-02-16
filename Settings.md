@@ -1,3 +1,4 @@
+
 ### The best way to understand the settings file is to Google search everything you don't fully understand.
 However, here are some basics to get you started. Things that aren't mentioned here can be gone through by yourself, but this will get you started on your way.
 #### You can learn more by:
@@ -12,6 +13,8 @@ These are the variables you'll be changing. You don't need to change any other f
 **"Set"** simply tells Windows to set variable **x** to value **y**.
 
  - **outFM:** Sets the output file format. Example: mp4
+ - **audiocopy:** Chooses to copy audio (will keep format, disable if errors or incompatible a/v formats). Default: `1`. Leave it `Blank` to disable audio copy, and allow the next argument.
+ - **audiocodec:** Chooses an output audio codec (Only use when `audiocopy` is left `Blank`). Default: `Blank`. Example: `audiocodec=aac`
  - **suf:** Set your output file's suffix. `_Proxy` is the default. 
  Setting it to `_Proxy` will transcode `test.mp4` into `text_Proxy.mp4` (Or the format you set above) -- This is Adobe Premiere Pro's default.
  - **outFLD:** Sets the output directory. `Blank by default`. Leave it blank will save your transcoded files to the input file's folder. Example: `D:\Documents` **WITHOUT a backslash (\) afterwards!**
