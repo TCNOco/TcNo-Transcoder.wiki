@@ -1,3 +1,4 @@
+
 ### It's always nice to see a new face around here :)
 **Before we get started:**
 Consider `settings.bat` a template file.
@@ -20,7 +21,7 @@ To better learn the software, cut a 1-minute portion of video out (or less): For
 
 ## To begin transcoding:
 #### Either:
- - Open `NVEncC.bat` (Recommended for beginners)
+ - Open `TcNo-Transcoder.bat` (Recommended for beginners)
 	 1. When prompted, `Drag and Drop` your video file into the program.
 	 2.  Click the Command Prompt window (To make sure it's selected) and press `ENTER`
 	 3. Press ENTER if you are happy with the folder it is in.
@@ -29,10 +30,20 @@ To better learn the software, cut a 1-minute portion of video out (or less): For
 		 - Type "nv" and hit `TAB` to enter either "NVEncC" or "NVEncC64" automatically. Press `SPACE` and type either `-h` or `--help`, and hit `ENTER` to read the full help file. This includes everything the command will run.
 
 **OR**
- - Drag and Drop one or multiple video files **directly onto** `NVEncC.bat`
+ - Drag and Drop one or multiple video files **directly onto** `TcNo-Transcoder.bat`
 	 - This will automatically run the command with only ONE check, asking you to enter `y` or `n` and hit `ENTER`
 	 - This is what you'll be using once you understand how the settings file works.
 	 Consider the settings file a template, that will be used across all the videos you drag and drop video files into it.
 
 Once the transcode is complete, you're free to use the file as you wish.
 If this is your first (or one of your first) times using TcNo Transcoder, then check the output file to make sure it meets your expectations. If it does not, change a few more settings in `settings.bat` and run the transcode again.
+
+## More information
+### You might want to know things like available input/output codecs, available GPU devices and more.
+**The easiest of which is:** Start `TcNo-Transcoder.bat` with arguments.
+(Run the command `TcNo-Transcoder.bat --help`, for example)
+ - `-h` or `--help`: Displays help information.
+ - `-i` or `--info`: Displays information about the program and it's creator
+ - `-d` or `--devices`: Displays available GPUs
+ - `-a` or `--audio`: Displays input and output audio codecs/formats
+ - `-v` or `--video`: Displays input and output video codecs/formats
