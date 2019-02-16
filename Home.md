@@ -10,3 +10,5 @@ Where do you begin?
 * [**Updating**](https://github.com/TcNobo/TcNo-Transcoder/wiki/Updating) -- Learn how to keep the software up to date, here.
 
 For **NVEncC Requirements** see: https://github.com/rigaya/NVEnc
+
+### At any time you can start `TcNo-Transcoder.bat` with `-h` or `--help` for information.
