@@ -8,6 +8,7 @@ Where do you begin?
 * [**Getting Started**](https://github.com/TcNobo/TcNo-Transcoder/wiki/Getting-Started) -- Your first few steps with TcNo Transcoder.
 * [**Settings**](https://github.com/TcNobo/TcNo-Transcoder/wiki/Settings) -- You need to change some things before you start rendering. Learn how to do so, here.
 * [**Updating**](https://github.com/TcNobo/TcNo-Transcoder/wiki/Updating) -- Learn how to keep the software up to date, here.
+* [**Queueing**](https://github.com/TcNobo/TcNo-Transcoder/wiki/Queueing) -- Learn how to queue up files to process at a later stage, say, overnight.
 
 For **NVEncC Requirements** see: https://github.com/rigaya/NVEnc
 
