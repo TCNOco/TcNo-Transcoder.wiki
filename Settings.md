@@ -55,3 +55,4 @@ Other options are half-pel and full-pel, decreasing in quality in that order.
  - **ovrr:** **OVERRIDES EVERY SETTING PRIOR EXCEPT FOR OTHERARGS**
 This lets you set everything yourself in the string here. Only do this if you understand what is being run.
 The program will only add the `input` and `output` files, as well as pick the right NVEncC encoder (x32 or x64). Everything entered here will be stuck right on the end of the string, to be run by the encoder.
+ - **afterCompletion:** Runs a command after a file is processed (happens with **every** file that is run. Every variable in TcNo-Transcoder.bat can be used here, but the one you'll likely use is `%outF%`, which is the output file of the transcode. For example: `set afterCompletion=ffmpeg -i "%outF%" "%outF%.mp3"` will be run as `ffmpeg -i "D:\Videos\p_Proxy.mp4" "D:\Videos\p_Proxy.mp4.mp3"`
