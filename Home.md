@@ -1,3 +1,4 @@
+
 ![TcNo Transcoder Banner](https://github.com/TcNobo/TcNo-Transcoder/blob/master/docs/img/banner1.png)
 # Welcome to the TcNo Transcoder Wiki!
 ### Here you will find info that will help you on your journey of:
@@ -9,7 +10,8 @@ Where do you begin?
 * [**Settings**](https://github.com/TcNobo/TcNo-Transcoder/wiki/Settings) -- You need to change some things before you start rendering. Learn how to do so, here.
 * [**Updating**](https://github.com/TcNobo/TcNo-Transcoder/wiki/Updating) -- Learn how to keep the software up to date, here.
 * [**Queueing**](https://github.com/TcNobo/TcNo-Transcoder/wiki/Queueing) -- Learn how to queue up files to process at a later stage, say, overnight.
+* [**Context Menu**](https://github.com/TcNobo/TcNo-Transcoder/wiki/Context-Menu) -- Learn more on Right-Clicking in Explorer to transcode videos. Really quick and easy to use.
 
 For **NVEncC Requirements** see: https://github.com/rigaya/NVEnc
 
-### At any time you can start `TcNo-Transcoder.bat` with `-h` or `--help` for information.
+### At any time you can start `TcNo-Transcoder.exe` with `-h` or `--help` for information.
