@@ -1,10 +1,9 @@
+
 ## There are a few ways to do this
 ### The simplest, and most reliable:
-Go to the [Official TcNo Transcoder GitHub](https://github.com/TcNobo/TcNo-Transcoder) and download the latest version. (https://github.com/TcNobo/TcNo-Transcoder)
-Click the green `Clone or download` and then `Download ZIP`
+Go to the [Official TcNo Transcoder GitHub](https://github.com/TcNobo/TcNo-Transcoder) and download the latest version from the releases tab: [https://github.com/TcNobo/TcNo-Transcoder/releases](https://github.com/TcNobo/TcNo-Transcoder/releases)
+Download the version that best suits your computer, and extract it to your current `TcNo-Transcoder` directory (**DO NOT** replace your existing `settings.cfg`, unless you want to redo your settings -- Which can also be done by deleting the file and running `TcNo-Transcoder.exe`)
 
-Extract to a folder to your current TcNo Transcoder directory.
- **DO NOT REPLACE settings.bat**, unless you want to redo all your settings. The easiest way to avoid this is to delete everything EXCEPT for `settings.bat` and when dragging in the new files, click `Do not replace`
 
 ### To update JUST NVEncC:
  1. Head to [rigaya's NVEnc repo](https://github.com/rigaya/NVEnc) (https://github.com/rigaya/NVEnc)
