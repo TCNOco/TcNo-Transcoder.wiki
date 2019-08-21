@@ -30,7 +30,6 @@ These are the variables you'll be changing. You don't need to change any other f
  - **Preset** Sets the encoder's preset. `performance` is default. Example: quality
  - **OutputDepth** Sets the encoder's Bit Depth. `8 is default`
  - **CUDASchedule** Sets how aggressively NVEncC will use your CPU. `spin` is default, and is the most demanding. NVEncC's default is `sync`
- - **DecodeMode** Sets the `input decoder` to either Hardware (Native/CUDA) or software. `avhw native` is default.
  - **SampleAspectRatio** `1:1` is default.
  - **Lookahead** Sets the number of frames NVEncC looks ahead.
  - **GOPLength** A higher number has more compression, but less quality. `0` is default.
